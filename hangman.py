@@ -2,7 +2,7 @@ import random
 
 word = ["python", "github", "coding", "computer","programming"]
 
-word = random.choice(words)
+word = random.choice(word)
 guessed_letters = []
 wrong_guesses = 0
 max_wrong_guesses = 6
