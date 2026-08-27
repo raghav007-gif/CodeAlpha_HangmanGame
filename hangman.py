@@ -1,11 +1,13 @@
 import random
 
-word = ["python", "github", "coding", "computer","programming"]
+words = ["python", "github", "coding", "computer", "programming"]
 
-word = random.choice(word)
+word = random.choice(words)
 guessed_letters = []
 wrong_guesses = 0
 max_wrong_guesses = 6
+
+
 def display_word():
     displayed_word = ""
 
@@ -16,7 +18,9 @@ def display_word():
             displayed_word += "_ "
 
     print("\nWord:", displayed_word)
-  while wrong_guesses < max_wrong_guesses:
+
+
+while wrong_guesses < max_wrong_guesses:
     display_word()
 
     guess = input("Guess a letter: ").lower()
